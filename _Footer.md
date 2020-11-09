@@ -1,0 +1,1 @@
+Copyright 2008-2020 [Object.NET](https://object.net/), Inc.
