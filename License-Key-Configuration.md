@@ -2,7 +2,7 @@
 
 A Mojee license key can be purchased online at [mojee.io/pricing](https://mojee.io/pricing).
 
-A license key is required unlock all 1743 emojis supported by Mojee. Without a Licese Key, only the 100 most popular emoji's are supported. See the [README](https://github.com/MojeeIO/Mojee#licensing) for more licensing details.
+A license key is required to unlock all 1743 emojis supported by Mojee. Without a Licese Key, only the 100 most popular emoji's are supported. See the [README](https://github.com/MojeeIO/Mojee#licensing) for more licensing details.
 
 Once a license key has been purchased, you will be sent an email with a key included. To add the license key to your Mojee project, two easy steps are required:
 
